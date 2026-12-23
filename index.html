@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunamganj, land of haors</title>
+<meta name="claude:search" content="A travel and heritage website for Sunamganj, Bangladesh. Scrolling moves a painted boat journey through a village kusti wrestling match, Tanguar Haor, Niladri Lake, the Jadukata river, Shimul Bagan, the Abduz Zahur Bridge and Hason Raja's songs. Below it is a chapter on kusti and a guide with a map, month-by-month seasons, history and directions, in English and Bangla.">
+<meta name="description" content="Discover Sunamganj: haors, hills, songs, wrestling and how to visit. In English and Bangla.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400..700&family=Tiro+Bangla&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#places" data-bn="সরাসরি গাইডে যান">Skip to the guide</a>
+<header class="bar" id="bar">
+  <a class="name" href="#top" data-bn="সুনামগঞ্জ">Sunamganj</a>
+  <a class="go" href="#kusti" data-bn="কুস্তি">Kusti</a>
+  <a class="go" href="#places" data-bn="ভ্রমণ গাইড">Travel guide</a>
+  <button class="lang" id="lang" lang="bn">বাংলা</button>
+</header>
+
+<main id="top">
+<div class="film" id="film">
+  <div class="stage" id="stage">
+
+    <!-- 0 Haor / 8 Finale -->
+    <img class="f" data-k="haor" src="img/haor.webp" alt="">
+    <div class="f" data-k="dusk" style="background:linear-gradient(#3a1d6e,#d9496a 48%,#f79a4b 62%,#1a1550 74%);mix-blend-mode:hard-light"></div>
+    <div class="l" data-k="cloud" style="width:calc(var(--u)*90)"><img src="img/cloud.webp" alt=""></div>
+    <div class="f" data-k="hero" style="background:linear-gradient(105deg,#04205ff2,#04205fd9 26%,#04205f80 42%,transparent 60%)"></div>
+    <!-- 6 Songs -->
+    <canvas class="f" data-k="stars" id="stars"></canvas>
+    <!-- 2 Niladri -->
+    <img class="f" data-k="niladri" src="img/niladri.webp" alt="">
+    <div class="f" data-k="nshade" style="background:linear-gradient(transparent 35%,#023a44e8 88%)"></div>
+    <!-- 3 Jadukata -->
+    <img class="f" data-k="jadukata" src="img/jadukata.webp" alt="" style="object-position:30% 50%">
+    <div class="f" data-k="sand" style="background:linear-gradient(200deg,#f3d9a8 12%,#f3d9a8b0 34%,transparent 58%)"></div>
+    <div class="l" data-k="lady" style="width:calc(var(--u)*24)"><img src="img/lady.webp" alt=""></div>
+    <!-- 4 Shimul -->
+    <img class="f" data-k="shimul" src="img/shimul.webp" alt="">
+    <div class="f" data-k="sshade" style="background:linear-gradient(#2a1330e0,#2a133066 45%,transparent 70%)"></div>
+    <img class="f" data-k="avenue" src="img/shimul-red.webp" alt="">
+    <div class="f" data-k="white" style="background:#fff"></div>
+    <!-- 5 Bridge -->
+    <div class="f" data-k="river" style="background:linear-gradient(transparent 68%,#0b3fae 68%,#062a7a)"></div>
+    <div class="l bridge" data-k="bridge" id="bridge"></div>
+    <!-- boats and foliage pass in front -->
+    <div class="l" data-k="ibis2" style="width:calc(var(--u)*9)"><img src="img/ibis.webp" alt=""></div>
+    <div class="l boat" data-k="fishers" style="width:calc(var(--u)*40)"><div class="bob"><img src="img/fishers.webp" alt=""><img class="mirror" src="img/fishers.webp" alt=""></div></div>
+    <div class="l boat" data-k="longboat" style="width:calc(var(--u)*62)"><div class="bob"><img src="img/longboat.webp" alt=""><img class="mirror" src="img/longboat.webp" alt=""></div></div>
+    <div class="l boat" data-k="boat" style="width:calc(var(--u)*50)"><div class="bob"><img src="img/boat.webp" alt=""><img class="mirror" src="img/boat.webp" alt=""></div></div>
+    <div class="l" data-k="t4" style="width:calc(var(--u)*34)"><img src="img/treeC.webp" alt=""></div>
+    <div class="l" data-k="t3" style="width:calc(var(--u)*38)"><img src="img/treeR.webp" alt=""></div>
+    <div class="l" data-k="t2" style="width:calc(var(--u)*48)"><img src="img/treeC.webp" alt="" style="transform:scaleX(-1)"></div>
+    <div class="l" data-k="t1" style="width:calc(var(--u)*50)"><img src="img/treeL.webp" alt="" style="transform:scaleX(-1)"></div>
+    <div class="l" data-k="t0" style="width:calc(var(--u)*44)"><img src="img/treeR.webp" alt="" style="transform:scaleX(-1)"></div>
+    <div class="l" data-k="ibis" style="width:calc(var(--u)*34)"><img src="img/ibis.webp" alt=""></div>
+    <!-- 1 Kusti -->
+    <div class="f thola" data-k="thola"><img src="img/thola.webp" alt=""></div>
+    <div class="f" data-k="kshade" style="background:linear-gradient(112deg,#04205ff2,#04205fcc 26%,#04205f59 44%,transparent 60%)"></div>
+    <div class="l" data-k="amin" style="width:calc(var(--u)*13)"><img src="img/amin.webp" alt=""></div>
+    <div class="l" data-k="mal" style="width:calc(var(--u)*56)"><img src="img/mal.webp" alt=""></div>
+    <div class="l" data-k="s2" style="width:calc(var(--u)*80)"><img src="img/shimB.webp" alt=""></div>
+    <div class="l" data-k="s1" style="width:calc(var(--u)*90)"><img src="img/shimA.webp" alt="" style="transform:scaleX(-1)"></div>
+    <div id="petals"></div>
+
+    <div class="f" data-k="tshade" style="background:linear-gradient(18deg,#03163ff0 8%,#03163fc0 30%,transparent 58%)"></div>
+    <section class="say top" data-k="x0">
+      <h1 data-bn="বছরের অর্ধেক সময় সুনামগঞ্জ জলের দেশ">Half the year, Sunamganj is water</h1>
+      <p data-bn="মেঘালয়ের পাহাড়ের নিচে হাওর, নৌকা আর গানের জেলা। নিচে স্ক্রল করুন, নৌকা আপনাকে নিয়ে যাবে।">A district of haors, boats and songs below the Meghalaya hills. Scroll, and the boat will take you through it.</p>
+    </section>
+    <p class="hint" data-k="hint" data-bn="যাত্রা শুরু করতে স্ক্রল করুন">Scroll to set off</p>
+
+    <section class="say top" data-k="xk">
+      <h2 data-bn="ভাইয়াপি কুস্তি">Bhaiyapi kusti</h2>
+      <p data-bn="সুনামগঞ্জের প্রাণের খেলা। এক গ্রাম আরেক গ্রামকে দাওয়াত দেয়, হাজারো মানুষ মাঠ ঘিরে দাঁড়ায়, আর দুই গ্রামের সেরা “মাল” মুখোমুখি হয়।">Sunamganj's own game. One village invites another, thousands ring the field, and each side sends out its best “mal”.</p>
+      <a class="btn" href="#kusti" data-bn="কুস্তির সবকিছু">All about kusti</a>
+    </section>
+    <section class="say" data-k="x1">
+      <h2 data-bn="টাঙ্গুয়ার হাওর">Tanguar Haor</h2>
+      <p data-bn="বর্ষায় হিজল-করচ গাছ জলে দাঁড়িয়ে থাকে, নৌকা চলে ডালপালার ফাঁক দিয়ে। শীতে আসে হাজার হাজার পরিযায়ী পাখি। ২০০০ সাল থেকে এটি রামসার স্বীকৃত জলাভূমি।">In the rains, hijol and koroch trees stand in the water and boats slip between them. In winter, tens of thousands of migratory waterfowl arrive. It has been a Ramsar wetland since 2000.</p>
+    </section>
+    <section class="say" data-k="x2">
+      <h2 data-bn="নীলাদ্রি লেক">Niladri Lake</h2>
+      <p data-bn="একসময় ছিল টেকেরঘাটের চুনাপাথরের খনি, এখন পাহাড়ের কোলে নীল-সবুজ লেক। আসল নাম শহীদ সিরাজ লেক, মুক্তিযুদ্ধের শহীদ সিরাজুল ইসলামের নামে।">Once a limestone quarry at Tekerghat, now blue-green water under the hills. Its official name is Shaheed Siraj Lake, after Sirajul Islam, who was killed in the 1971 Liberation War.</p>
+    </section>
+    <section class="say ink top right" data-k="x3">
+      <h2 data-bn="যাদুকাটা নদী">Jadukata River</h2>
+      <p data-bn="মেঘালয় থেকে নেমে আসা স্বচ্ছ জল আর বিস্তীর্ণ বালুচর। পাশের বারেক টিলায় উঠলে পুরো নদীটা একসঙ্গে দেখা যায়।">Clear water down from Meghalaya, and wide flats of sand. Climb Barik Tila on its bank to see the whole river at once.</p>
+    </section>
+    <section class="say top" data-k="x4">
+      <h2 data-bn="শিমুল বাগান">Shimul Bagan</h2>
+      <p data-bn="ফাল্গুন এলে যাদুকাটার পাড়ের সারি সারি শিমুল গাছ পাতা ঝরিয়ে লাল ফুলে ভরে যায়।">When spring comes, row after row of silk-cotton trees beside the Jadukata drop their leaves and turn red.</p>
+    </section>
+    <section class="say top wide" data-k="x5">
+      <h2 data-bn="আব্দুজ জহুর সেতু">Abduz Zahur Bridge</h2>
+      <p data-bn="সুরমার ওপর স্টিল ট্রাসের এই সেতু জেলা শহরকে তাহিরপুর, বিশ্বম্ভরপুর, জামালগঞ্জ ও মধ্যনগরের দিকে যুক্ত করেছে। হাওরের পথ এখান থেকেই শুরু।">A steel-truss crossing of the Surma, built to link the town with Tahirpur, Bishwamvarpur, Jamalganj and Madhyanagar. The road to the haors starts here.</p>
+    </section>
+
+    <div class="l sky" data-k="sky" id="sky"></div>
+    <section class="say" data-k="x6" id="singer" aria-live="polite"><h2></h2><p></p></section>
+
+    <section class="say centre top" data-k="x8">
+      <p class="huge" style="font-family:var(--display);margin:0" lang="bn">সুনামগঞ্জ</p>
+      <a class="btn" href="#places" data-bn="ভ্রমণের পরিকল্পনা করুন">Plan your visit</a>
+    </section>
+
+    <nav class="rail" id="rail" aria-label="Scenes"></nav>
+  </div>
+</div>
+
+<div class="guide" id="guide">
+  <section class="band kheid" id="kusti">
+    <div class="in">
+      <div class="duo">
+        <div><h2 data-bn="কুস্তি খেইড়, সুনামগঞ্জের প্রাণ">Kusti kheid, the pride of Sunamganj</h2>
+        <p class="lead" data-bn="“ভাইয়াপি” মানে বন্ধুত্ব। দুই গ্রামের এই কুস্তিতে জেতার চেয়ে বড় কথা সম্পর্ক। আয়োজক গ্রাম গরু-খাসি জবাই করে মেহমানদের খাওয়ায়।">“Bhaiyapi” means friendship. When two villages wrestle, the bond matters more than the score. The hosts slaughter cattle and goats to feed their guests.</p>
+        <p class="lead" data-bn="খেলা শুরু হয় বর্ষায়, চলে হেমন্ত পর্যন্ত, সদর, শান্তিগঞ্জ, বিশ্বম্ভরপুর, তাহিরপুর ও জামালগঞ্জের গ্রামে গ্রামে।">The season opens in the rains and runs until late autumn, in villages across Sadar, Shantiganj, Bishwamvarpur, Tahirpur and Jamalganj.</p></div>
+        <figure><img src="img/kusti-scene.webp" alt="Drawing of two wrestlers locked together on an open field, a judge in a white shirt and checked lungi with one arm raised, and a crowd with umbrellas below the hills" loading="lazy">
+        <figcaption data-bn="এটি আঁকা ছবি, আলোকচিত্র নয়">This is a drawing, not a photograph</figcaption></figure>
+      </div>
+      <p class="rule" data-bn="হাঁটু বা শরীরের কোনো অঙ্গ মাটি ছুঁলেই হার। শূন্যে তুলে ফেললেও হার।">Touch the ground with a knee or any part of the body, and you lose. Be lifted clean off it, and you lose too.</p>
+      <h3 class="sub" data-bn="এক দিনে তিন ধাপ">Three rounds in a day</h3>
+      <ol class="rounds" id="rounds"></ol>
+      <h3 class="sub" data-bn="মাঠের ভাষা">The language of the field</h3>
+      <dl class="words" id="words"></dl>
+      <div class="latest">
+        <div><h3 data-bn="সাম্প্রতিক আসর">A recent tournament</h3>
+        <p data-bn="৫ ডিসেম্বর ২০২৬, সদরের গৌরারং ইউনিয়নের মাঠে পাঁচ উপজেলার ৮৫ জন কুস্তিগির লড়েছেন। চ্যাম্পিয়ন সুনামগঞ্জ সদর, রানারআপ বিশ্বম্ভরপুর, তৃতীয় জামালগঞ্জ।">On 5 December 2026, 85 wrestlers from five upazilas met on a field in Gourarang union, Sadar. Sunamganj Sadar won, Bishwamvarpur came second and Jamalganj third.</p></div>
+        <div><h3 data-bn="ভিডিওতে দেখুন">Watch real matches</h3>
+        <p><a href="https://www.youtube.com/watch?v=r8v72i15Dws" data-bn="মাঠে মাঠে দর্শকের ঢল, ঢাকা পোস্ট">Crowds at the kusti fields, Dhaka Post</a></p>
+        <p><a href="https://www.youtube.com/watch?v=tT1QDfl-WMw" data-bn="সুনামগঞ্জের ঐতিহ্যবাহী কুস্তি খেলা, ইনডিপেনডেন্ট টিভি">Sunamganj's traditional kusti, Independent TV</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="places">
+    <div class="in">
+      <h2 data-bn="জেলাটিকে চিনুন">Find your way around</h2>
+      <p class="lead" data-bn="সুনামগঞ্জ বাংলাদেশের উত্তর-পূর্বে, সিলেট বিভাগে। উত্তরে ভারতের মেঘালয়, পূর্বে সিলেট, পশ্চিমে নেত্রকোনা ও কিশোরগঞ্জ, দক্ষিণে হবিগঞ্জ। মানচিত্রে একটি জায়গা বেছে নিন।">Sunamganj lies in north-east Bangladesh, in Sylhet Division, with Meghalaya to the north, Sylhet to the east, Netrokona and Kishoreganj to the west and Habiganj to the south. Choose a place on the map.</p>
+      <dl class="facts">
+        <div><dt data-bn="মানুষ (জনশুমারি ২০২২)">people (2022 census)</dt><dd data-bn="২৬,৯৫,৪৯৬">2,695,496</dd></div>
+        <div><dt data-bn="উপজেলা">upazilas</dt><dd data-bn="১২টি">12</dd></div>
+        <div><dt data-bn="জেলা হয়">became a district</dt><dd data-bn="১৯৮৪">1984</dd></div>
+        <div><dt data-bn="প্রধান নদী">main rivers</dt><dd data-bn="সুরমা, কুশিয়ারা">Surma, Kushiyara</dd></div>
+      </dl>
+      <div class="atlas">
+        <div class="map"><svg id="map" viewBox="0 -50 830 770" role="group" aria-label="Map of Sunamganj District"></svg>
+          <p class="note" data-bn="অবস্থান আনুমানিক। মধ্যনগর উপজেলা (২০২১) এই মানচিত্রে ধর্মপাশার অংশ হিসেবে দেখানো।">Pins are approximate. Madhyanagar, made an upazila in 2021, is shown here as part of Dharmapasha.</p></div>
+        <div><div class="card" id="card" aria-live="polite"></div></div>
+      </div>
+      <div class="pick" id="pick"></div>
+    </div>
+  </section>
+
+  <section class="band year" id="year">
+    <div class="in">
+      <div class="top">
+        <div><h2 data-bn="কখন যাবেন, পানিই বলে দেবে">The water decides when to go</h2>
+        <p class="lead" data-bn="একই জায়গা, দুই রূপ। মাস বদলে দেখুন হাওর কীভাবে বদলায়।">The same place, two landscapes. Change the month and watch the haor fill and empty.</p></div>
+        <div class="now" id="now" aria-live="polite"></div>
+      </div>
+      <div class="months" id="months"></div>
+      <div class="pond" id="pond" aria-hidden="true">
+        <svg class="hills" viewBox="0 0 1200 300" preserveAspectRatio="none"><path d="M0 190L90 150 190 170 330 80 450 130 560 60 690 120 800 90 930 150 1050 110 1200 170V300H0Z" fill="#0d47bf"/><path d="M0 240L140 200 300 230 470 170 640 220 820 180 1000 230 1200 200V300H0Z" fill="#0a3a9f"/></svg>
+        <div class="land"></div>
+        <img class="tree" src="img/tree.webp" alt="">
+        <div class="w"><img src="img/longboat.webp" alt=""></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band past" id="history">
+    <div class="in">
+      <h2 data-bn="লাউড় রাজ্য থেকে আজ">From the kingdom of Laur to today</h2>
+      <ol id="time"></ol>
+    </div>
+  </section>
+
+  <section class="band folk" id="culture">
+    <div class="in">
+      <figure><img src="img/karim.webp" alt="Portrait of Shah Abdul Karim, chin resting on his hand" loading="lazy">
+      <figcaption data-bn="বাউল সম্রাট শাহ আবদুল করিম। ছবি: উজ্জ্বল দাশ">Shah Abdul Karim, the “Baul emperor”. Photo: Ujjal Das</figcaption></figure>
+      <div class="t">
+        <h2 data-bn="গান, নাচ আর নৌকা বাইচ">Songs, dances and boat races</h2>
+        <div class="list" id="folk"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band trip" id="trip">
+    <div class="in">
+      <h2 data-bn="কীভাবে যাবেন">Getting there</h2>
+      <div class="cols">
+        <ol>
+          <li><h3 data-bn="সুনামগঞ্জ শহরে আসুন">Reach Sunamganj town</h3><p data-bn="ঢাকা থেকে সরাসরি বাস আছে। ট্রেন বা প্লেনে এলে সিলেটে নামুন, সেখান থেকে সড়কপথে সুনামগঞ্জ। শহরে রেললাইন নেই।">Direct buses run from Dhaka. By train or plane, come to Sylhet and continue by road. The town itself has no railway.</p></li>
+          <li><h3 data-bn="শহরটা দেখে নিন">See the town first</h3><p data-bn="সুরমার পাড়ে হাছন রাজার বাড়ি ও জাদুঘর, তারপর আব্দুজ জহুর সেতু।">Visit Hason Raja's house and museum beside the Surma, then the Abduz Zahur Bridge.</p></li>
+          <li><h3 data-bn="সেতু পেরিয়ে তাহিরপুর">Cross the bridge to Tahirpur</h3><p data-bn="মোটরসাইকেল বা সিএনজিতে তাহিরপুর বা লাউড়ের গড়। ওঠার আগেই ভাড়া ঠিক করে নিন।">Take a motorbike or CNG auto-rickshaw to Tahirpur or Laurergarh. Agree the fare before you get on.</p></li>
+          <li><h3 data-bn="নৌকায় হাওর, বাইকে সীমান্ত">Haor by boat, border by bike</h3><p data-bn="তাহিরপুর থেকে নৌকায় টাঙ্গুয়ার হাওর হয়ে টেকেরঘাট। নীলাদ্রি, বারেক টিলা, শিমুল বাগান ও যাদুকাটা কাছাকাছি, একসঙ্গে দেখা যায়।">Boats go from Tahirpur through Tanguar Haor to Tekerghat. Niladri, Barik Tila, Shimul Bagan and the Jadukata are close together and fit in one trip.</p></li>
+        </ol>
+        <div class="care">
+          <h3 data-bn="হাওরে গেলে মনে রাখুন">On the haor</h3>
+          <ul>
+            <li data-bn="সব সময় লাইফ জ্যাকেট পরুন।">Wear a life jacket the whole time.</li>
+            <li data-bn="স্থানীয় গাইড নিন, নির্ধারিত নৌপথে চলুন।">Use a local guide and keep to the marked routes.</li>
+            <li data-bn="প্লাস্টিক বা ময়লা পানিতে ফেলবেন না।">Put no plastic or waste in the water.</li>
+            <li data-bn="উচ্চ শব্দে গান বা ক্যাম্পফায়ার নয়।">No loud music and no campfires.</li>
+            <li data-bn="পাখি বা মাছ ধরবেন না, দূর থেকে দেখুন।">Do not hunt or fish. Watch wildlife from a distance.</li>
+          </ul>
+          <p data-bn="২০২৫ সালের জুনে জেলা প্রশাসন ওয়াচ টাওয়ার এলাকায় হাউসবোট চলাচল স্থগিত করে। যাওয়ার আগে বর্তমান নিয়ম জেনে নিন।">In June 2025 the district administration suspended houseboats around the watchtower. Check the current rules before you travel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div class="in">
+      <h2 lang="bn">সুনামগঞ্জ</h2>
+      <p data-bn="এটি একটি স্বাধীন পরিচিতিমূলক সাইট, সরকারি ওয়েবসাইট নয়। ভাড়া, সময়সূচি ও নিয়ম বদলাতে পারে।">An independent introduction to the district, not a government website. Fares, timetables and rules can change.</p>
+      <details><summary data-bn="ছবির কৃতিত্ব">Picture credits</summary>
+        <p data-bn="ছবিগুলো উইকিমিডিয়া কমন্স থেকে নেওয়া, কেটে ও ডিজিটাল তুলির ছোঁয়ায় বদলানো। বদলানো ছবিগুলো মূল লাইসেন্সেই ব্যবহারযোগ্য। সেতু ও কুস্তির ছবি আঁকা।">Photographs come from Wikimedia Commons. They were cut out, recoloured and given a painted finish, and the altered versions carry the same licences as the originals. The bridge and the kusti pictures are drawings.</p>
+        <ul id="credits"></ul></details>
+      <details><summary data-bn="তথ্যসূত্র">Sources</summary><ul id="sources"></ul></details>
+    </div>
+  </footer>
+</div>
+</main>
+<script src="map.js"></script>
+<script src="content.js"></script>
+<script src="film.js"></script>
+</body>
+</html>
