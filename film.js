@@ -156,7 +156,7 @@ $('#pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b)
 
 /* ---------- Year ---------- */
 let month=new Date().getMonth();
-function season(m){month=m;const[k,l]=YEAR[m],s=SEASONS[k];
+function season(m){month=m;const s=MONTHS[m],l=s.lv;
   $('#now').innerHTML=`<h3>${esc(s.l[L])}</h3><p>${esc(s.t[L])}</p>`;
   $('#pond').style.setProperty('--lv',88-l*42+'%');$('.pond .land').style.background=s.c;
   $$('#months button').forEach((b,j)=>b.setAttribute('aria-pressed',j===m))}
