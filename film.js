@@ -194,7 +194,7 @@ function speak(){
   sing(who);show(place);season(month);
 }
 $('#lang').addEventListener('click',()=>{L=L?0:1;try{localStorage.setItem('sunamganj-lang',L)}catch(e){}speak()});
-$('#credits').innerHTML=CREDITS.map(c=>`<li><a href="${esc(c[3])}">${esc(c[0])}</a>, ${esc(c[1])}, ${esc(c[2])}</li>`).join('');
-$('#sources').innerHTML=SOURCES.map(c=>`<li><a href="${esc(c[1])}">${esc(c[0])}</a></li>`).join('');
+$('#credits').innerHTML=CREDITS.map(c=>`<li><a href="${esc(c[3])}" target="_blank" rel="noopener">${esc(c[0])}</a>, ${esc(c[1])}, ${esc(c[2])}</li>`).join('');
+$('#sources').innerHTML=SOURCES.map(c=>`<li><a href="${esc(c[1])}" target="_blank" rel="noopener">${esc(c[0])}</a></li>`).join('');
 speak();size();
 }
