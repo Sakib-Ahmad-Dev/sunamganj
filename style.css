@@ -91,7 +91,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* The guide */
 .kheid{background:#0d5a34;color:#fff}
 .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,72px);align-items:center}
-.duo figure{margin:0}.duo img{display:block;width:100%}.duo figcaption{font-size:15px;margin-top:10px}
+.duo figure{margin:0}.duo img{display:block;width:100%;height:auto}.duo figcaption{font-size:15px;margin-top:10px}
 .rule{font:400 clamp(26px,3.3vw,44px)/1.25 var(--display);background:var(--gold);color:var(--ink);padding:clamp(24px,3.4vw,48px);margin:clamp(40px,5vw,68px) 0 0;text-wrap:balance}
 .sub{font-size:clamp(26px,2.5vw,36px);margin-top:clamp(44px,5vw,68px)}
 .rounds{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
