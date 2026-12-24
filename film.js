@@ -170,7 +170,13 @@ burger.addEventListener('click',()=>menu(!bar.classList.contains('open')));
 $('#menu').addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
 document.addEventListener('click',e=>{if(!e.target.closest('#bar'))menu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&bar.classList.contains('open')){menu(false);burger.focus()}});
-matchMedia('(min-width:821px)').addEventListener('change',()=>menu(false));
+matchMedia('(min-width:1101px)').addEventListener('change',()=>menu(false));
+
+// Mark the section being read
+const links=$$('#menu a'),secs=links.map(a=>$(a.hash));
+const seen=new IntersectionObserver(()=>{const y=innerHeight*.4,n=secs.findIndex(s=>{const r=s.getBoundingClientRect();return r.top<=y&&r.bottom>y});
+  links.forEach((a,i)=>i===n?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))},{rootMargin:'-40% 0px -59% 0px'});
+secs.forEach(s=>seen.observe(s));
 
 /* ---------- Language ---------- */
 $$('[data-bn]').forEach(e=>e.dataset.en=e.textContent);

@@ -24,7 +24,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .bar .go,.bar .lang{min-height:44px;padding:0 16px;display:flex;align-items:center;text-decoration:none;font-weight:500;border-radius:22px}
 .bar .lang{background:#fff;color:var(--ink);border:0}
 .bar:not(.dark,.solid){text-shadow:0 1px 10px #0a1633b0}.bar .lang{text-shadow:none}
-.bar .menu{display:flex;gap:8px}.bar .more,.bar .burger{display:none}
+.bar .menu{display:flex}.bar .burger{display:none}
+.bar .menu .go{padding:0 clamp(9px,1vw,16px);white-space:nowrap;text-underline-offset:8px;text-decoration-thickness:2px}
+.bar .menu .go:hover,.bar .menu [aria-current]{text-decoration-line:underline}
+.bar .lang{margin-left:8px}
 .bar.dark{color:var(--ink)}
 .bar.dark .lang{background:var(--ink);color:#fff}
 .bar.solid{background:#fff;color:var(--ink)}
@@ -183,7 +186,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .foot ul{padding-left:1.4em;columns:2;column-gap:48px;font-size:15px}
 .foot li{margin-bottom:8px;break-inside:avoid;overflow-wrap:anywhere}
 
-@media(max-width:820px){
+@media(max-width:1100px){
   html{scroll-padding-top:59px}
   .bar{padding-block:8px}.bar .name{font-size:24px}
   .bar .burger{display:grid;place-content:center;gap:7px;width:44px;height:44px;margin-right:-10px;padding:0;background:none;border:0;color:inherit}
@@ -193,6 +196,9 @@ button{font:inherit;color:inherit;cursor:pointer}
   .bar .menu{position:absolute;inset:100% 0 auto;display:block;padding:4px var(--pad) 16px;background:#fff;color:var(--ink);text-shadow:none;max-height:calc(100dvh - 60px);overflow-y:auto;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}
   .bar.open .menu{visibility:visible;opacity:1;transform:none}
   .bar .menu .go{display:flex;min-height:54px;padding:0;border-radius:0;font-size:20px}.bar .menu .go+.go{border-top:1px solid #0a163322}
+  .bar .menu [aria-current]{color:var(--blue);text-decoration:none}
+}
+@media(max-width:820px){
   .rail{right:2px}.rail button{height:26px;width:26px}
   .say{padding-right:20px;bottom:88px}.say p{margin-top:12px;line-height:1.48}
   .say.right{left:var(--pad);right:auto}
