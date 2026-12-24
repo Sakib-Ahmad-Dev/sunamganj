@@ -2,8 +2,8 @@
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const film=$('#film'), stage=$('#stage'), END=9;      // film length, in scenes
-let L=0;                                                  // 0 English, 1 Bangla
-try{L=+(localStorage.getItem('sunamganj-lang')||0)?1:0}catch(e){}
+let L=1;                                                  // 0 English, 1 Bangla (default)
+try{L=+(localStorage.getItem('sunamganj-lang')??1)?1:0}catch(e){}
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 /* ---------- Artwork drawn in code ---------- */
@@ -163,11 +163,21 @@ function season(m){month=m;const[k,l]=YEAR[m],s=SEASONS[k];
 $('#months').innerHTML=MON.map((m,i)=>`<button data-i="${i}"></button>`).join('');
 $('#months').addEventListener('click',e=>{const b=e.target.closest('button');if(b)season(+b.dataset.i)});
 
+/* ---------- Phone menu ---------- */
+const burger=$('#burger');
+function menu(on){bar.classList.toggle('open',on);burger.setAttribute('aria-expanded',on);burger.setAttribute('aria-label',on?(L?'মেনু বন্ধ করুন':'Close menu'):(L?'মেনু খুলুন':'Open menu'))}
+burger.addEventListener('click',()=>menu(!bar.classList.contains('open')));
+$('#menu').addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
+document.addEventListener('click',e=>{if(!e.target.closest('#bar'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&bar.classList.contains('open')){menu(false);burger.focus()}});
+matchMedia('(min-width:821px)').addEventListener('change',()=>menu(false));
+
 /* ---------- Language ---------- */
 $$('[data-bn]').forEach(e=>e.dataset.en=e.textContent);
 function speak(){
   document.documentElement.lang=L?'bn':'en';
   $$('[data-bn]').forEach(e=>e.textContent=L?e.dataset.bn:e.dataset.en);
+  document.title=L?'সুনামগঞ্জ, হাওরের দেশ':'Sunamganj, land of haors';menu(bar.classList.contains('open'));
   const b=$('#lang');b.textContent=L?'English':'বাংলা';b.lang=L?'en':'bn';
   [...rail.children].forEach((r,i)=>{r.children[1].textContent=SCENES[i][L];r.setAttribute('aria-label',SCENES[i][L])});
   $$('#months button').forEach((r,i)=>r.textContent=MON[i][L]);
